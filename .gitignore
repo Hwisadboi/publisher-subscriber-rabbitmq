@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+
+# Runtime databases
+data/*.db
+
+# Keep folders in Git
+!data/.gitkeep
+!screenshots/.gitkeep
